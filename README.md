@@ -2,7 +2,7 @@
 
 Personal portfolio of **Karunakar Cheekolu**, AI Engineer, live at **https://karun-ch.github.io**.
 
-Six case studies of production AI systems (LLM agents, RAG, grounded assistants and the AWS infrastructure under them), each with an architecture diagram, key engineering decisions and measured results.
+Six case studies of grounded AI systems (LLM agents, RAG, NL-to-Cypher and the AWS infrastructure under them), four in live beta and two client demos, each with an architecture diagram, key engineering decisions and measured results.
 
 ## How it's built
 

@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Karunakar Cheekolu",
   "short_name": "KC",
-  "description": "Karunakar Cheekolu, AI Engineer: production LLM agents, RAG and the AWS infrastructure under them. Grounded, deterministic where it matters, human-gated.",
+  "description": "Karunakar Cheekolu, AI Engineer: LLM systems deployed on AWS, from document AI and tool-calling agents to RAG and NL-to-Cypher over knowledge graphs. Grounded, tested and human-gated.",
   "lang": "en",
   "start_url": "/",
   "scope": "/",
