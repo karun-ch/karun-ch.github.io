@@ -1,0 +1,39 @@
+# Karunakar Cheekolu
+
+AI engineer at Aispresso Labs: agents, RAG and document AI on AWS.
+LLM systems that stay correct: code decides, the model explains, and every number traces back to evidence.
+
+## Systems
+- Plant copilot (Live beta, beta updates ongoing): Plain-English plant questions, with guards that stop silent query failures. https://karun-ch.github.io/work/plant-copilot/
+- Forward pricing (Live beta, beta updates ongoing): Auditable forward prices, with an AI agent that cannot invent a number. https://karun-ch.github.io/work/forward-pricing/
+- Rivvet (Live beta, beta updates ongoing): Code-cited structural design, deterministic where it matters. https://karun-ch.github.io/work/rivvet/
+- Procurement agent (Live beta, beta updates ongoing): An email-driven agent that prepares every step, while humans commit the money. https://karun-ch.github.io/work/procurement-agent/
+- Lending hub (Demo): AI reads the loan file, code does the credit maths, named staff decide. https://karun-ch.github.io/work/lending-hub/
+- Warranty Genie (Demo): Claude reads the evidence so reviewers only handle real exceptions. https://karun-ch.github.io/work/warranty-genie/
+
+## The guard chain (plant copilot)
+question > schema (Titan embedding, LanceDB) > Claude writes read-only Cypher > EXPLAIN > pattern guard > ceiling guard > binding guard > one repair pass > answer, with the Cypher shown
+
+## Measured
+- 15+: AI and full-stack applications delivered at Aispresso Labs
+- 10: of them deployed on AWS for client use
+- 3,800+: automated tests across four of the six systems above
+- 92% from 18%: top-5 venue hit rate, back-tested on 13 past events, after rebuilding a recommender’s ranking
+- 3.7× faster: graph node writes when loading our team’s multi-million-node plant knowledge graph: a 1 GB export searchable in 22 minutes
+- 70 eval cases: golden and adversarial cases for a tool-calling pricing agent that rejects untraceable numbers
+
+## Stack
+- Generative AI: LLMs, Amazon Bedrock (Claude, Nova, Titan), OpenAI API (GPT), Gemini, Llama, Multimodal LLMs, Prompt engineering, Structured outputs, Guardrails
+- Agents and retrieval: AI agents, Tool calling, Agentic workflows, Pydantic AI, Human-in-the-loop, RAG, Hybrid search (BM25 + vector), Qdrant, LanceDB, FAISS, NL-to-Cypher
+- LLM reliability: LLM evals, Test-gated releases, LLM observability, Prompt caching, Model fallbacks, Cost controls
+- Machine learning: PyTorch, Hugging Face Transformers, scikit-learn, NLP, Computer vision, OpenCV
+- Languages and frameworks: Python, TypeScript, JavaScript, SQL, FastAPI, Flask, Node.js, REST APIs, Next.js, React
+- Cloud and DevOps: AWS EC2, ECS Fargate, Bedrock, Lambda, API Gateway, S3, DynamoDB, Cognito, IAM, SSM, Docker, Nginx, Caddy, systemd, Linux, CI/CD
+- Data and tools: PostgreSQL, Neo4j, SQLite, ETL, Data cleaning, Pandas, Pytest, Power BI, Git, GitHub Actions, Claude Code, Codex
+
+## Contact
+- Email: karunakarcheekolu09@gmail.com
+- Résumé: https://karun-ch.github.io/assets/Karunakar_Cheekolu_Resume.pdf
+- LinkedIn: https://www.linkedin.com/in/karunakar-ch9/
+- GitHub: https://github.com/karun-ch
+- Based in Hyderabad and Bengaluru, India. Open to full-time AI engineer roles.
