@@ -2,7 +2,7 @@
 
 Personal portfolio of **Karunakar Cheekolu**, AI Engineer, live at **https://karun-ch.github.io**.
 
-Case studies of six AI systems (LLM agents, RAG, NL-to-Cypher and the AWS infrastructure under them): four in live beta and two demos. Each one shows how the parts connect, which part is mine, the key engineering decisions and the results.
+Case studies of seven AI systems (LLM agents, RAG, NL-to-Cypher and the AWS infrastructure under them): five in live beta and two demos. Each one shows how the parts connect, which part is mine or co-built, the key engineering decisions and the results.
 
 ## How it's built
 
@@ -16,7 +16,7 @@ Case studies of six AI systems (LLM agents, RAG, NL-to-Cypher and the AWS infras
 
 ```
 index.html              homepage
-work/index.html         all six systems
+work/index.html         all seven systems
 work/<slug>/index.html  case studies
 404.html                not-found page (served automatically by GitHub Pages)
 assets/css/site.css     design tokens, layout and components

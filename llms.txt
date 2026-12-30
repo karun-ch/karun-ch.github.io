@@ -6,6 +6,7 @@ LLM systems that stay correct: code decides, the model explains, and every numbe
 ## Systems
 - Plant copilot (Live beta, beta updates ongoing): Plain-English plant questions, with guards that stop silent query failures. https://karun-ch.github.io/work/plant-copilot/
 - Forward pricing (Live beta, beta updates ongoing): Auditable forward prices, with an AI agent that cannot invent a number. https://karun-ch.github.io/work/forward-pricing/
+- AI calling agent (Live beta, beta updates ongoing; co-built with a teammate): Live phone calls by an AI agent, with email addresses and phone numbers read back to check them. https://karun-ch.github.io/work/calling-agent/
 - Rivvet (Live beta, beta updates ongoing): Code-cited structural design, deterministic where it matters. https://karun-ch.github.io/work/rivvet/
 - Procurement agent (Live beta, beta updates ongoing): An email-driven agent that prepares every step, while humans commit the money. https://karun-ch.github.io/work/procurement-agent/
 - Lending hub (Demo): AI reads the loan file, code does the credit maths, named staff decide. https://karun-ch.github.io/work/lending-hub/
@@ -17,7 +18,7 @@ question > schema (Titan embedding, LanceDB) > Claude writes read-only Cypher > 
 ## Measured
 - 15+: AI and full-stack applications delivered at Aispresso Labs
 - 10: of them deployed on AWS for client use
-- 3,800+: automated tests across four of the six systems above
+- 3,800+: automated tests across four of the seven systems above
 - 92% from 18%: top-5 venue hit rate, back-tested on 13 past events, after rebuilding a recommender’s ranking
 - 3.7× faster: graph node writes when loading our team’s multi-million-node plant knowledge graph: a 1 GB export searchable in 22 minutes
 - 70 eval cases: golden and adversarial cases for a tool-calling pricing agent that rejects untraceable numbers
